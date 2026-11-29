@@ -3,7 +3,7 @@
 Run `python3 scripts/update_openrouter_free_models.py` from the repo root to refresh.
 """
 
-OPENROUTER_FREE_MODELS_UPDATED_AT = "2026-11-28T10:25:44Z"
+OPENROUTER_FREE_MODELS_UPDATED_AT = "2026-11-29T10:21:42Z"
 
 OPENROUTER_FREE_FALLBACK_MODELS = [
     "baidu/ernie-5.5-flash-preview:free",
