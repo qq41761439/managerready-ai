@@ -20,7 +20,7 @@ services:
       - key: AI_MODEL
         value: nvidia/nemotron-3-super-120b-a12b:free
       - key: AI_FALLBACK_MODELS
-        value: ~recursive/flint-latest:free,recursive/flint-v1.1:free,baidu/ernie-5.5-flash-preview:free,liquid/lfm-3-1.7b:free,nvidia/nemotron-3.5-lightning:free,nvidia/nemotron-3-ultra-550b-a55b:free,openrouter/free
+        value: ~recursive/flint-latest:free,recursive/flint-v1.1:free,liquid/lfm-3-1.7b:free,nvidia/nemotron-3.5-lightning:free,nvidia/nemotron-3-ultra-550b-a55b:free,openrouter/free
       - key: AI_TIMEOUT_SECONDS
         value: "90"
       - key: AI_ENABLE_MOCK_FALLBACK
