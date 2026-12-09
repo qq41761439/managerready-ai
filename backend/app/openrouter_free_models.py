@@ -3,7 +3,7 @@
 Run `python3 scripts/update_openrouter_free_models.py` from the repo root to refresh.
 """
 
-OPENROUTER_FREE_MODELS_UPDATED_AT = "2026-12-08T13:11:51Z"
+OPENROUTER_FREE_MODELS_UPDATED_AT = "2026-12-09T14:50:26Z"
 
 OPENROUTER_FREE_FALLBACK_MODELS = [
     "~recursive/flint-latest:free",
