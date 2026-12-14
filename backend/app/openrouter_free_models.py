@@ -3,12 +3,14 @@
 Run `python3 scripts/update_openrouter_free_models.py` from the repo root to refresh.
 """
 
-OPENROUTER_FREE_MODELS_UPDATED_AT = "2026-12-13T15:57:57Z"
+OPENROUTER_FREE_MODELS_UPDATED_AT = "2026-12-14T17:23:34Z"
 
 OPENROUTER_FREE_FALLBACK_MODELS = [
     "~recursive/flint-latest:free",
     "recursive/flint-v1.1:free",
     "liquid/lfm-3-1.7b:free",
+    "~z-ai/glm-latest:free",
+    "z-ai/glm-5.3:free",
     "nvidia/nemotron-3.5-lightning:free",
     "nvidia/nemotron-3-ultra-550b-a55b:free",
     "openrouter/free",
