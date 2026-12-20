@@ -3,7 +3,7 @@
 Run `python3 scripts/update_openrouter_free_models.py` from the repo root to refresh.
 """
 
-OPENROUTER_FREE_MODELS_UPDATED_AT = "2026-12-19T07:53:14Z"
+OPENROUTER_FREE_MODELS_UPDATED_AT = "2026-12-20T08:08:31Z"
 
 OPENROUTER_FREE_FALLBACK_MODELS = [
     "prime-intellect/intellect-4:free",
